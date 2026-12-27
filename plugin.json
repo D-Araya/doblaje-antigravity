@@ -1,0 +1,31 @@
+{
+  "name": "doblaje",
+  "displayName": "Doblaje al español",
+  "version": "1.0.0",
+  "description": "Dobla cursos y videos al español: transcripción local, traducción del agente, voz, subtítulos, verificación y glosario de pronunciación.",
+  "author": {
+    "name": "D-Araya"
+  },
+  "homepage": "https://github.com/D-Araya/doblaje-antigravity",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/D-Araya/doblaje-antigravity"
+  },
+  "keywords": [
+    "doblaje",
+    "español",
+    "dubbing",
+    "spanish",
+    "traducción",
+    "subtítulos",
+    "whisper",
+    "edge-tts",
+    "youtube",
+    "cursos"
+  ],
+  "suggestedPrompts": [
+    "Dobla al español el curso que está en esta carpeta",
+    "Aplica mis correcciones de apuntes/correcciones.md al doblaje",
+    "Busca los términos mal pronunciados y mejora el glosario"
+  ]
+}
