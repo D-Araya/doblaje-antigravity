@@ -16,7 +16,7 @@ import sys
 import time
 from pathlib import Path
 
-from comun import APUNTES, CONFIG, CURSO, LOGS, VERIFICACION, VIDEOS, lecciones
+from comun import APUNTES, CONFIG, CURSO, LOGS, VERIFICACION, lecciones, video_es
 
 sys.stdout.reconfigure(encoding="utf-8", line_buffering=True)
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -59,7 +59,7 @@ def herramienta(*args: str) -> subprocess.CompletedProcess:
 
 def situacion() -> str:
     """'' si todo está terminado y auditado; si no, qué falta."""
-    faltan = [k for k in claves if not (VIDEOS / f"{k}_es.mp4").is_file() or not (VERIFICACION / f"{k}.txt").is_file()]
+    faltan = [k for k in claves if not video_es(k).is_file() or not (VERIFICACION / f"{k}.txt").is_file()]
     if faltan:
         return f"faltan {len(faltan)} de {n} lecciones por montar o verificar: {' '.join(faltan[:15])}"
     r = herramienta("auditar")
